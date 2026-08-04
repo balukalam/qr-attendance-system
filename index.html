@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QR Attendance System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/html5-qrcode"></script>
+</head>
+
+<body>
+
+<h2>📱 QR Attendance System</h2>
+
+<input
+type="text"
+id="name"
+placeholder="Enter your name">
+
+<br><br>
+
+<div id="reader"></div>
+
+<br>
+
+<button id="downloadBtn">
+📥 Download Attendance
+</button>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="scanner.js"></script>
+<script type="module" src="export.js"></script>
+
+</body>
+</html>
